@@ -1,8 +1,22 @@
 import readline = require("readline-sync");
+import { LivroDigital } from "./src/model/LivroDigital";
+import { LivroFisico } from "./src/model/LivroFisico";
+
 
 export function main() {
 
     let opcao: number;
+
+    const livroFisico: LivroFisico = new LivroFisico(1, "O Iluminado", "Stephen King", 39.9, "Suspense", 300);
+    livroFisico.listar();
+    livroFisico.preco = 44.9;
+    livroFisico.listar();
+
+    const livroDigital: LivroDigital = new LivroDigital(2, "Clean Code", "Robert C. Martin", 49.9, "Programação", 5);
+    livroDigital.listar();
+    livroDigital.preco = 59.9;
+    livroDigital.listar();
+
 
     while (true) {
 
