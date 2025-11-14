@@ -2,7 +2,7 @@ import { Livro } from "../model/Livro";
 
 
 export interface LivroRepository {
-    listar(): Livro[];                  
+    listar(): void;                  
     buscarPorId(id: number): Livro | null;
     adicionar(livro: Livro): void;      
     atualizar(livro: Livro): void;      
